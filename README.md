@@ -31,3 +31,8 @@ Karena hasil mentah operasi XOR dapat menghasilkan karakter non-printable yang b
    sudo apt update
 
    sudo apt install php php-mysql mysql-server -y
+2\. Import SQL
+\'\'\'bash
+   sudo mysql -e "CREATE DATABASE IF NOT EXISTS db_kripto_xor;"
+   
+   sudo mysql db_kripto_xor < db_kripto_xor.sql
